@@ -1,0 +1,106 @@
+body {
+  font-family: Roboto, sans-serif;
+  background-color: #f8f8f8;
+  margin: 0;
+}
+
+header {
+  text-align: center;
+  padding-bottom: 10px;
+  padding-top: 40px;
+  position: relative;
+  color: #ffffff;
+  background-color: rgb(49, 143, 215);
+}
+
+header h1 , header h5{
+  margin: 0;
+}
+
+.pic-profile {
+  position: absolute;
+  bottom: 0; 
+  right: 40px; 
+  margin: 0;
+}
+
+.input-todo-area {
+  text-align: center;
+  padding: 20px 20px;
+  background-color: #fff;
+  margin-bottom: 30px;
+}
+
+.js-input-name,
+.js-input-date,
+.add-button {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 16px;
+  margin: 0 5px; 
+}
+
+.js-input-date {
+  width: auto; 
+}
+
+.add-button {
+  background-color: #4CAF50; 
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.add-button:hover {
+  background-color: #45a049;
+}
+
+.js-todo-list {
+  display: grid;
+  
+  grid-template-columns: 1fr auto auto;
+
+  row-gap: 15px;
+  column-gap: 10px;
+
+  max-width: 700px;
+  margin: 0 auto;
+
+  align-items: center; 
+}
+
+.js-todo-list div {
+  background-color: #fff;
+  padding: 15px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  word-break: break-word; 
+}
+
+.js-todo-list div:nth-child(3n+1) {
+    border-top-right-radius: 0;
+    border-bottom-right-radius: 0;
+    border-right: none; 
+}
+
+.js-todo-list div:nth-child(3n+2) {
+    border-top-left-radius: 0;
+    border-bottom-left-radius: 0;
+    color: #555; 
+}
+
+.delete-button {
+  padding: 10px 15px;
+  font-size: 16px;
+  background-color: #da0f00; 
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  height: 100%; 
+}
+
+.delete-button:hover {
+  background-color: #9c0a00;
+}
